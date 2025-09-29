@@ -1,0 +1,16 @@
+{
+    "name": "task4",
+    "version": "1.0.0",
+    "description": "task4",
+    "main": "src/randm.js",
+    "scripts": {
+      "start": "node src/randm.js"
+    },
+    "dependencies": {
+      "cli-table3": "^0.6.1",
+      "readline-sync": "^1.4.10"
+    },
+    "engines": {
+      "node": ">=20"
+    }
+  }
